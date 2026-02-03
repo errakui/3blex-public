@@ -196,7 +196,7 @@ npm run dev
 
 ## 📄 Licenza
 
-Proprietario - 3Blex Network © 2024
+Proprietario - 3Blex Network © 2025-2026
 
 ---
 
